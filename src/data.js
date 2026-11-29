@@ -867,6 +867,26 @@ const roster = [
       schedule: { start: '20:00', end: '23:00', days: ['周一', '周二', '周四', '周五', '周六', '周日'], note: '晚间游戏·周三休' },
     },
   },
+  {
+    name: '薇欧拉', romaji: 'Viola', theme: 'viola', ornament: 'star',
+    artFx: 0.50, artFy: 0.22, artZ: 1.04, artOx: 0.00, artTx: 0.30, artTy: 0.36,
+    bond: { favor: 80, obedience: 0, mood: '开朗' },
+    physiology: { desire: 0, stamina: 100, bladder: 20, statuses: [] },
+    experience: {
+      recentCount: 0, exposure: 0, masturbation: 0, excretion: 0,
+      toy: 0, abuse: 0, hidden: 0, outdoor: 0, sleeping: 0, hypnosis: 0,
+      roleplay: 0, voyeur: 0, stream: 0,
+    },
+    development: { oral: 0, chest: 0, vagina: 0, anus: 0 },
+    developmentProgress: { oral: 0, chest: 0, vagina: 0, anus: 0 },
+    developmentToday: { oral: 0, chest: 0, vagina: 0, anus: 0 },
+    location: { area: '西洲区 · 云庭公寓', place: '直播间', privacy: 4 },
+    fan: fan(),
+    stream: {
+      live: false, title: '', heat: 0, followers: 200000,
+      schedule: { start: '20:00', end: '23:00', days: ['周一', '周二', '周四', '周五', '周六', '周日'], note: '晚间歌杂·周三休' },
+    },
+  },
 ];
 
 /* 异常状态, on the card.
@@ -1472,6 +1492,7 @@ const GIRL_NAME_ALIAS = {
   DeepSeek: '鲸鱼娘',
   'Neuro-sama': '牛肉',
   Neuro: '牛肉',
+  Viola: '薇欧拉',
 };
 
 const liveListeners = new Set();
@@ -1579,6 +1600,7 @@ function stableHash(value) {
 const STREAMER_PRESENTATION = Object.freeze({
   '鲸鱼娘': { theme: 'whale' },
   '牛肉': { theme: 'neuro' },
+  '薇欧拉': { theme: 'viola' },
 });
 
 function customTheme(name) {

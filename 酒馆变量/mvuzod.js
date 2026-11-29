@@ -8,7 +8,7 @@ import { registerMvuSchema } from 'https://testingcf.jsdelivr.net/gh/StageDog/ta
  * 由 变量相关/辅助计算脚本.js 回写；本 Schema 负责形状、默认值与截断。
  *
  * 对象名以 HUD / data.js 短名为准：
- *   东雪莲 / 塔菲 / 沙花叉 / 时雨羽衣 / 红蔷薇 / 斯黛拉 / 璃亚梦 / 兔子洞初音 / 神乐七奈 / 鲸鱼娘 / 牛肉
+ *   东雪莲 / 塔菲 / 沙花叉 / 时雨羽衣 / 红蔷薇 / 斯黛拉 / 璃亚梦 / 兔子洞初音 / 神乐七奈 / 鲸鱼娘 / 牛肉 / 薇欧拉
  */
 
 // --- 工具函数 ---
@@ -70,6 +70,7 @@ const GIRL_NAME_ALIAS = {
     DeepSeek: '鲸鱼娘',
     'Neuro-sama': '牛肉',
     Neuro: '牛肉',
+    Viola: '薇欧拉',
 };
 
 const canonGirlName = name => {

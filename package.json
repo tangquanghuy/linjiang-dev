@@ -111,6 +111,7 @@
     "shell:local": "node scripts/make-local-hud-shell.mjs",
     "tavern:blackout": "node scripts/check-status-blackout.mjs",
     "tavern:blackout:shots": "node scripts/check-status-blackout.mjs --shots",
+    "streamer:check:1129": "node scripts/check-streamer-presentation-1129.mjs",
     "development:check": "node scripts/check-development-progress.mjs",
     "overlay:assets": "node scripts/check-overlay-resources.mjs",
     "auction:balance": "node scripts/check-auction-balance.mjs",
